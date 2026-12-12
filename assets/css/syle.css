@@ -3741,3 +3741,83 @@ footer::before {
   font-size: 20px;
   font-weight: 800;
 }
+
+/* Textile instrument directory */
+#instruments {
+  margin-top: 4rem;
+  scroll-margin-top: 110px;
+  color: var(--primary);
+}
+#instruments header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  border-radius: 20px;
+  background: linear-gradient(115deg, var(--primary-dark), var(--primary-light));
+  color: white;
+  margin-bottom: 1.25rem;
+}
+#instrument-title {
+  color: white;
+  font-weight: 750;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+#instruments header p { margin: 0; color: #daebfa; }
+#instruments input {
+  width: min(100%, 20rem);
+  min-width: 0;
+  padding: .85rem 1rem;
+  border-radius: 12px;
+  border: 0;
+  color: var(--primary);
+}
+#instruments input:focus { outline: 3px solid var(--accent-light); }
+.instrument-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+  gap: 1.25rem;
+  align-items: start;
+}
+.instrument-grid article {
+  background: white;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-md);
+  border-radius: 18px;
+  padding: 1.25rem;
+}
+.instrument-grid h3 {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.instrument-grid i {
+  padding: .65rem;
+  border-radius: 12px;
+  background: var(--bg-warm);
+  color: var(--secondary);
+}
+.instrument-grid a:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  min-height: 46px;
+  padding: .65rem .25rem;
+  border-top: 1px solid #edf1f5;
+  color: var(--primary);
+  font-size: .92rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.instrument-grid a::after { content: "\2192"; color: var(--secondary); }
+.instrument-grid article a:is(:hover, :focus-visible) {
+  background: var(--bg-warm);
+  color: #b40010;
+  text-decoration: underline;
+}

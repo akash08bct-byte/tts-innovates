@@ -92,10 +92,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                                     </td></tr>
                                     <tr><td class="footer">
                                     <strong>TEXA Innovates</strong><br>
-                                    #438-A, Kamarajar Road, Lakshmipuram, Peelamedu<br>
-                                    Coimbatore - 641 004, Tamil Nadu, India<br><br>
-                                    <a href="tel:+919585544887">+91 95855 44887</a> | 
-                                    <a href="tel:+919944557561">+91 99445 57561</a><br>
+                                    TTS India Instruments, WXXJ+Q3Q, LIC Colony, Kurichi, Podanur, Tamil Nadu 641023<br><br>
+                                    <span style="display: none;"><a href="tel:+919585544887">+91 95855 44887</a> |
+                                    <a href="tel:+919944557561">+91 99445 57561</a><br></span>
                                     <a href="mailto:info@texainnovates.com">info@texainnovates.com</a> | 
                                     <a href="https://texainnovates.com">texainnovates.com</a><br><br>
                                     © ' . date("Y") . ' TEXA Innovates. All rights reserved.<br>
@@ -169,8 +168,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                                 </td></tr>
                                 <tr><td class="footer">
                                 <strong>TEXA Innovates</strong><br>
-                                #438-A, Kamarajar Road, Lakshmipuram, Peelamedu, Coimbatore - 641 004<br>
-                                <a href="mailto:info@texainnovates.com">info@texainnovates.com</a> | +91 95855 44887<br><br>
+                                TTS India Instruments, WXXJ+Q3Q, LIC Colony, Kurichi, Podanur, Tamil Nadu 641023<br>
+                                <a href="mailto:info@texainnovates.com">info@texainnovates.com</a><span style="display: none;"> | +91 95855 44887</span><br><br>
                                 © ' . date("Y") . ' TEXA Innovates. All rights reserved.
                                 </td></tr>
                             </table>
