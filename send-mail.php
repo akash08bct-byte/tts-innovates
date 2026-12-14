@@ -36,13 +36,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $adminMail->isSMTP();
         $adminMail->Host = 'smtp.hostinger.com';
         $adminMail->SMTPAuth = true;
-        $adminMail->Username = 'info@texainnovates.com';
-        $adminMail->Password = 'Texa@4887!'; // App Password – keep secret!
+        $adminMail->Username = 'info@ttsindiainstruments.com';
+        $adminMail->Password = 'TTSInfo@123!'; // App Password – keep secret!
         $adminMail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $adminMail->Port = 465;
 
-        $adminMail->setFrom('info@texainnovates.com', 'TEXA Innovates Website');
-        $adminMail->addAddress('info@texainnovates.com'); // Admin email
+        $adminMail->setFrom('info@ttsindiainstruments.com', 'TTS India Instruments Website');
+        $adminMail->addAddress('info@ttsindiainstruments.com'); // Admin email
         // Optional: $adminMail->addReplyTo($email, $name); // lets admin reply directly to user
 
         $adminMail->isHTML(true);
@@ -54,7 +54,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                             <head>
                             <meta charset="UTF-8">
                             <meta name="viewport" content="width=device-width, initial-scale=1.0">
-                            <title>New Enquiry - TEXA Innovates</title>
+                            <title>New Enquiry - TTS India Instruments</title>
                             <style type="text/css">
                                 body{margin:0;padding:0;font-family:Arial,Helvetica,sans-serif;background:#f4f4f4;-webkit-font-smoothing:antialiased;}
                                 table{border-collapse:collapse;}
@@ -91,13 +91,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                                     <p style="margin-top:32px;">You can reply directly to this email to contact the sender.</p>
                                     </td></tr>
                                     <tr><td class="footer">
-                                    <strong>TEXA Innovates</strong><br>
+                                    <strong>TTS India Instruments</strong><br>
                                     TTS India Instruments, WXXJ+Q3Q, LIC Colony, Kurichi, Podanur, Tamil Nadu 641023<br><br>
                                     <span style="display: none;"><a href="tel:+919585544887">+91 95855 44887</a> |
                                     <a href="tel:+919944557561">+91 99445 57561</a><br></span>
-                                    <a href="mailto:info@texainnovates.com">info@texainnovates.com</a> | 
-                                    <a href="https://texainnovates.com">texainnovates.com</a><br><br>
-                                    © ' . date("Y") . ' TEXA Innovates. All rights reserved.<br>
+                                    <a href="mailto:info@ttsindiainstruments.com"></a> | 
+                                    <a href="https://ttsindiainstruments.com">ttsindiainstruments.com</a><brinfo@ttsindiainstruments.com><br>
+                                    © ' . date("Y") . ' TTS India Instruments. All rights reserved.<br>
                                     Automated notification – no need to reply.
                                     </td></tr>
                                 </table>
@@ -118,17 +118,17 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $userMail->isSMTP();
         $userMail->Host = 'smtp.hostinger.com';
         $userMail->SMTPAuth = true;
-        $userMail->Username = 'info@texainnovates.com';
-        $userMail->Password = 'Texa@4887!';
+        $userMail->Username = 'info@ttsindiainstruments.com';
+        $userMail->Password = 'TTSInfo@123!';
         $userMail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $userMail->Port = 465;
 
-        $userMail->setFrom('info@texainnovates.com', 'TEXA Innovates');
+        $userMail->setFrom('info@ttsindiainstruments.com', 'TTS India Instruments');
         $userMail->addAddress($email, $name);
-        // Optional: $userMail->addReplyTo('info@texainnovates.com', 'TEXA Support');
+        // Optional: $userMail->addReplyTo('info@ttsindiainstruments.com', 'TTS India Instruments Support');
 
         $userMail->isHTML(true);
-        $userMail->Subject = 'Thank You for Reaching Out - TEXA Innovates';
+        $userMail->Subject = 'Thank You for Reaching Out - TTS India Instruments';
 
         $userMail->Body = '
                         <!DOCTYPE html>
@@ -136,7 +136,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                         <head>
                         <meta charset="UTF-8">
                         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-                        <title>Thank You - TEXA Innovates</title>
+                        <title>Thank You - TTS India Instruments</title>
                         <style type="text/css">
                             body{margin:0;padding:0;font-family:Arial,Helvetica,sans-serif;background:#f4f4f4;}
                             .container{max-width:600px;margin:20px auto;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.08);}
@@ -155,7 +155,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                             <table class="container" cellpadding="0" cellspacing="0" border="0">
                                 <tr><td class="header"><h1>Thank You, ' . htmlspecialchars($name) . '!</h1></td></tr>
                                 <tr><td class="content">
-                                <p>We have received your enquiry and appreciate you reaching out to TEXA Innovates.</p>
+                                <p>We have received your enquiry and appreciate you reaching out to TTS India Instruments.</p>
                                 <p>Our team will review your message and get back to you as soon as possible — usually within 24-48 hours.</p>
                                 <p><strong>Your submitted details:</strong></p>
                                 <ul style="list-style:none;padding-left:0;">
@@ -163,14 +163,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                                     <li><strong>Message summary:</strong> ' . htmlspecialchars(substr($message, 0, 150)) . (strlen($message) > 150 ? '...' : '') . '</li>
                                 </ul>
                                 <p style="text-align:center;">
-                                    <a href="https://texainnovates.com" class="btn" style="text-decoration:none; color:#fff;">Visit Our Website</a>
+                                    <a href="https://ttsindiainstruments.com" class="btn" style="text-decoration:none; color:#fff;">Visit Our Website</a>
                                 </p>
                                 </td></tr>
                                 <tr><td class="footer">
-                                <strong>TEXA Innovates</strong><br>
+                                <strong>TTS India Instruments</strong><br>
                                 TTS India Instruments, WXXJ+Q3Q, LIC Colony, Kurichi, Podanur, Tamil Nadu 641023<br>
-                                <a href="mailto:info@texainnovates.com">info@texainnovates.com</a><span style="display: none;"> | +91 95855 44887</span><br><br>
-                                © ' . date("Y") . ' TEXA Innovates. All rights reserved.
+                                <a href="mailto:info@ttsindiainstruments.com">info@ttsindiainstruments.com</a><span style="display: none;"> | +91 95855 44887</span><br><br>
+                                © ' . date("Y") . ' TTS India Instruments. All rights reserved.
                                 </td></tr>
                             </table>
                             </td></tr>
@@ -178,7 +178,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                         </body>
                         </html>';
 
-        $userMail->AltBody = "Hi $name,\n\nThank you for contacting TEXA Innovates.\nWe have received your message and will get back to you soon.\n\nBest regards,\nTEXA Innovates Team\nhttps://texainnovates.com";
+        $userMail->AltBody = "Hi $name,\n\nThank you for contacting TTS India Instruments.\nWe have received your message and will get back to you soon.\n\nBest regards,\nTTS India Instruments Team\nhttps://ttsindiainstruments.com";
 
         $userMail->send();
 
